@@ -51,6 +51,15 @@
   <div class="card"><canvas id="chart" width="900" height="240"></canvas></div>
 </main>
 
-    <script src="app.js" defer></script>
+    <script>
+    // Served over HTTP: run the readable ES modules in js/.
+    // Opened as a local file (file://): browsers block ES modules, so use the prebuilt bundle (node build.mjs).
+    (function () {
+        var s = document.createElement('script');
+        if (location.protocol === 'file:') { s.src = 'dist/app.js'; }
+        else { s.type = 'module'; s.src = 'js/main.js'; }
+        document.body.appendChild(s);
+    })();
+    </script>
 </body>
 </html>

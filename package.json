@@ -1,0 +1,9 @@
+{
+  "name": "genetic-algorithm-visualizer",
+  "private": true,
+  "description": "Genetic algorithm visualizer (plain ES modules, no dependencies)",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "python3 -m http.server 8000"
+  }
+}
